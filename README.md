@@ -4,7 +4,7 @@ Generate KiCad 10 schematic symbols from template drawings. The tool makes one
 symbol for each pin ordering of a part family.
 
 **Status: early.** The tool reads and writes KiCad files through
-`eedesigncore` 0.38.0. No package index carries `eedesigncore` yet. Install it from
+`eedesigncore` 0.46.3. No package index carries `eedesigncore` yet. Install it from
 its source first, then install this package.
 
 ## What it does

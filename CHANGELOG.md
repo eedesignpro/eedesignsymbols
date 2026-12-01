@@ -5,6 +5,22 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-01
+
+### Added
+
+- A dependency license test, `tests/test_dependency_licenses.py`, with the reviewed list
+  `licenses/dependencies.toml`. It walks the installed requirement tree and fails on a
+  distribution that is not reviewed, on a changed declared license, and on a distribution
+  whose license limits use (listed under `[restricted]`). Copyleft licenses pass. The dev
+  extra adds `packaging`, which the test needs.
+
+### Changed
+
+- The eedesigncore pin moves from 0.38.0 to 0.46.3. All 8 generators write the same
+  89 files, byte for byte, with 0.38.0 and 0.46.1, and the tests give the same result.
+  0.46.3 has the same code as 0.46.1; only its version number and license files differ.
+
 ## [0.2.0] - 2026-10-27
 
 ### Added
@@ -162,5 +178,6 @@ release bumps that value from none to `0.1.0`. Provenance is excluded from
 the content comparison (ADR-002), so the version bump on its own does not
 rewrite the in-house library.
 
-[Unreleased]: https://github.com/eedesignpro/eedesignsymbols/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/eedesignpro/eedesignsymbols/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/eedesignpro/eedesignsymbols/compare/v0.2.0...v0.3.0
 [0.1.0]: https://github.com/eedesignpro/eedesignsymbols/releases/tag/v0.1.0
