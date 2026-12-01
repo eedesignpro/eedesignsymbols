@@ -5,6 +5,15 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-01
+
+### Added
+
+- `scripts/check_output.py`: builds every symbol in parallel and compares each file with
+  `tests/expected_output.sha256`, with the `generator_version` value left out of the hash.
+  The list holds the 89 files of 0.3.0, which are the same with eedesigncore 0.38.0 and 0.46.3.
+  Run it before a release and after a move of the eedesigncore pin (README, Check the output).
+
 ## [0.3.0] - 2026-12-01
 
 ### Added

@@ -82,6 +82,18 @@ python -m pytest
 Some tests read reference symbol files that this copy does not carry. Those
 tests skip.
 
+## Check the output
+
+`scripts/check_output.py` builds every symbol and compares each file with
+`tests/expected_output.sha256` (`sha256sum` format; the `generator_version` value is left
+out of the hash). It takes a few seconds. Run it before a release and after a move of the
+`eedesigncore` pin:
+
+1. Change the pin in `pyproject.toml` and install.
+2. Run `python scripts/check_output.py` and the tests.
+3. All files identical: release. A file changed: find out why. If the change is intended,
+   run `python scripts/check_output.py --update` and state the change in `CHANGELOG.md`.
+
 ## License
 
 GNU General Public License, version 3 or later. See `LICENSE`.
